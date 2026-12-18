@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Modular Medical, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Modular Medical, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/modularmedical-ir-concept/
+  Styled from the company's own CORPORATE website (https://www.modularmedical.com/), not the IR
+  landing page that Concepts A-C are built from: its navy header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Modular Medical's build uses: 1 video hero -> 2 feature cards -> 3 featured story -> 4 mint band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Modular Medical's build: video hero, feature-card section, featured story, mint wave band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Modular Medical, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Hero -->
+    <section class="slide mm-hero" data-index="0">
+      <!-- Module: homepage hero (background video under the site's navy shade, centred white headline). Frame: the
+           Pivot app on a phone, from the homepage video. Facts: Apr 9, 2026 release (510(k) clearance). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Still from the modularmedical.com homepage video: a hand holding a phone with the Pivot app">
+      <div class="mm-center">
+        <h2>Pivot<sup>&trade;</sup> is FDA cleared</h2>
+        <p>A tubeless insulin patch pump for people ready to move beyond injections. FDA 510(k) clearance, April 2026.</p>
+        <span class="mm-pill">PIVOT TUBELESS PATCH PUMP</span>
+      </div>
+    </section>
+
+    <!-- Slide 2: Advancing insulin delivery -->
+    <section class="slide mm-mint" data-index="1">
+      <!-- Module: "Advancing Insulin Delivery" section (mint-to-grey gradient, white feature cards with cyan titles),
+           with the site's exploded Pivot render. Facts: Dec 2026 deck; Jun 30 and Sep 3, 2026 releases. -->
+      <img class="mm-render" src="assets/render.jpg" alt="Exploded render of the Pivot pump and cartridge, from modularmedical.com">
+      <h2 class="mm-h">Advancing insulin delivery</h2>
+      <div class="mm-cards">
+        <div class="mm-card"><p class="mm-ct">510(k) cleared</p><p>April 2026. First patients on Pivot in June 2026.</p></div>
+        <div class="mm-card"><p class="mm-ct">User friendly</p><p>Push the button to bolus. No controller, no charging.</p></div>
+        <div class="mm-card"><p class="mm-ct">Market demand</p><p>Potential $3 billion US market (company estimate).</p></div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Featured story -->
+    <section class="slide mm-story" data-index="2">
+      <!-- Module: Featured Stories card (story image, navy title, orange date, hairline, body). Facts: Nov 19, 2026 release. -->
+      <img class="mm-map" src="assets/map.jpg" alt="Featured-story image from modularmedical.com: a US map with network lines">
+      <div class="mm-sbody">
+        <h2>Coverage agreements with all three of the nation&rsquo;s largest PBMs</h2>
+        <p class="mm-date">NOVEMBER 19, 2026</p>
+        <div class="mm-sstats">
+          <div><p class="mm-v">182M+</p><p class="mm-l">Lives in their networks</p></div>
+          <div><p class="mm-v">~80%</p><p class="mm-l">Of US Rx claims processed</p></div>
+        </div>
+        <p class="mm-note">Coverage for each patient follows the health plan&rsquo;s formulary.</p>
+      </div>
+    </section>
+
+    <!-- Slide 4: Launch band -->
+    <section class="slide mm-band" data-index="3">
+      <!-- Module: the mint "Get in Touch" band with the site's wave artwork. Facts: Nov 24, 2026 release; company
+           analysis of PurpleLab claims data; company boilerplate on the founder. -->
+      <img class="mm-waves" src="assets/waves.jpg" alt="">
+      <div class="mm-bcopy">
+        <h2>From five U.S. markets to 15 in 2027</h2>
+        <p>Pivot&rsquo;s rollout began in October 2026. By the company&rsquo;s analysis, the 15-market plan would reach:</p>
+        <div class="mm-bstats">
+          <div><p class="mm-v">45%</p><p class="mm-l">of new US pump starts, up from 15%</p></div>
+          <div><p class="mm-v">31%</p><p class="mm-l">of top pump prescribers, up from 14%</p></div>
+        </div>
+        <p class="mm-note">Founded by Paul DiPerna, creator of Tandem Diabetes and the t:slim pump.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="Modular Medical, Inc." width="64" height="28">
+    <span id="ticker">NASDAQ:&nbsp;MODD</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Pivot features"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: PBM coverage"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Launch"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Pivot is FDA 510(k) cleared. Market size, reach and launch figures are company estimates and plans; PBM coverage follows each plan&rsquo;s formulary. Forward-looking statements; see SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
